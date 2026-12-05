@@ -1,0 +1,15 @@
+{
+  "protocol": "melt-vtj/1",
+  "package": "@melt-js/comps-vue3",
+  "version": "2026.12.5-1",
+  "library": "MeltCompsVue3",
+  "assetsLibrary": "MeltCompsVue3Material",
+  "components": [
+    "TypewriterText",
+    "MagneticButton",
+    "CompareSlider"
+  ],
+  "material": "2e2e1807a7769047/material.js",
+  "hel": "2e2e1807a7769047/hel.js",
+  "umd": "2e2e1807a7769047/umd.js"
+}
