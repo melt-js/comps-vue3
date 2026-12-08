@@ -3,17 +3,17 @@
     "name": "comps-vue3",
     "app_group_name": "comps-vue3",
     "git_repo_url": "",
-    "online_version": "2026.12.5-1",
-    "build_version": "2026.12.5-1",
+    "online_version": "2026.12.8-2",
+    "build_version": "2026.12.8-2",
     "platform": "unpkg",
-    "create_at": "2026-12-05T08:16:26.230Z"
+    "create_at": "2026-12-08T16:23:07.304Z"
   },
   "version": {
     "plugin_ver": "5.4.3",
     "extract_mode": "build",
     "sub_app_name": "comps-vue3",
-    "sub_app_version": "comps-vue3@2026.12.5-1",
-    "version_tag": "2026.12.5-1",
+    "sub_app_version": "comps-vue3@2026.12.8-2",
+    "version_tag": "2026.12.8-2",
     "src_map": {
       "webDirPath": "",
       "htmlIndexSrc": "https://melt-js.github.io/comps-vue3/hel_dist/index.html",
@@ -21,11 +21,11 @@
       "iframeSrc": "",
       "chunkCssSrcList": [],
       "chunkJsSrcList": [
-        "https://melt-js.github.io/comps-vue3/hel_dist/js/runtime.6a64e35f.js",
-        "https://melt-js.github.io/comps-vue3/hel_dist/js/vendor.51683e37.js",
-        "https://melt-js.github.io/comps-vue3/hel_dist/js/app.2547d9d3.js",
-        "https://melt-js.github.io/comps-vue3/hel_dist/js/libProperties.d87de89d.js",
-        "https://melt-js.github.io/comps-vue3/hel_dist/js/loadApp.ced5eb3c.js"
+        "https://melt-js.github.io/comps-vue3/hel_dist/js/runtime.88a418a3.js",
+        "https://melt-js.github.io/comps-vue3/hel_dist/js/vendor.578cdd2d.js",
+        "https://melt-js.github.io/comps-vue3/hel_dist/js/app.48cbae19.js",
+        "https://melt-js.github.io/comps-vue3/hel_dist/js/libProperties.59091710.js",
+        "https://melt-js.github.io/comps-vue3/hel_dist/js/loadApp.41fffd9a.js"
       ],
       "staticCssSrcList": [],
       "staticJsSrcList": [],
@@ -36,35 +36,24 @@
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "https://melt-js.github.io/comps-vue3/hel_dist/js/runtime.6a64e35f.js"
+            "src": "https://melt-js.github.io/comps-vue3/hel_dist/js/runtime.88a418a3.js",
+            "defer": "defer"
           }
         },
         {
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "https://melt-js.github.io/comps-vue3/hel_dist/js/vendor.51683e37.js"
+            "src": "https://melt-js.github.io/comps-vue3/hel_dist/js/vendor.578cdd2d.js",
+            "defer": "defer"
           }
         },
         {
           "tag": "script",
           "append": true,
           "attrs": {
-            "src": "https://melt-js.github.io/comps-vue3/hel_dist/js/app.2547d9d3.js"
-          }
-        },
-        {
-          "tag": "script",
-          "append": true,
-          "attrs": {
-            "src": "https://melt-js.github.io/comps-vue3/hel_dist/js/libProperties.d87de89d.js"
-          }
-        },
-        {
-          "tag": "script",
-          "append": true,
-          "attrs": {
-            "src": "https://melt-js.github.io/comps-vue3/hel_dist/js/loadApp.ced5eb3c.js"
+            "src": "https://melt-js.github.io/comps-vue3/hel_dist/js/app.48cbae19.js",
+            "defer": "defer"
           }
         }
       ],
@@ -364,8 +353,8 @@
       "srvModSrcList": [],
       "srvModSrcIndex": ""
     },
-    "html_content": "<!doctype html><html lang=\"\"><head><meta charset=\"utf-8\"/><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><title>@melt-js/comps-vue3</title><script data-helappend=\"0\" src=\"https://unpkg.com/vue@3.5.44/dist/vue.global.prod.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-vue3/hel_dist/js/runtime.6a64e35f.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-vue3/hel_dist/js/vendor.51683e37.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-vue3/hel_dist/js/app.2547d9d3.js\"></script></head><body><noscript><strong>We're sorry but @melt-js/comps-vue3 doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id=\"app\"></div></body></html>",
-    "create_at": "2026-12-05T08:16:26.230Z",
+    "html_content": "<!doctype html><html lang=\"\"><head><meta charset=\"utf-8\"/><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\"/><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"/><title>@melt-js/comps-vue3</title><script data-helappend=\"0\" src=\"https://unpkg.com/vue@3.5.44/dist/vue.global.prod.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-vue3/hel_dist/js/runtime.88a418a3.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-vue3/hel_dist/js/vendor.578cdd2d.js\"></script><script defer=\"defer\" src=\"https://melt-js.github.io/comps-vue3/hel_dist/js/app.48cbae19.js\"></script></head><body><noscript><strong>We're sorry but @melt-js/comps-vue3 doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id=\"app\"></div></body></html>",
+    "create_at": "2026-12-08T16:23:07.304Z",
     "desc": "this version meta is created by hel-dev-utils@5.4.3"
   }
 }

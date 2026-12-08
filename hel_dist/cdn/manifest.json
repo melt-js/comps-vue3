@@ -1,6 +1,6 @@
 {
   "name": "@melt-js/comps-vue3",
-  "version": "2026.12.5-1",
+  "version": "2026.12.8-2",
   "entries": {
     "@melt-js/comps-vue3": {
       "specifier": "@melt-js/comps-vue3",
